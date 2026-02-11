@@ -1,0 +1,40 @@
+# Jupyter Notebooks
+*.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# Virtual environments
+venv/
+ENV/
+.env/
+
+# Data files
+*.tsv
+*.xls
+*.xlsx
+*.h5
+*.pickle
+*.pkl
+*.joblib
+
+# Model file
+my_model.h5
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Misc
+*.swp
+*.bak
+*.tmp
+
+# VS Code
+.vscode/
